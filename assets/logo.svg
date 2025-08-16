@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" role="img" aria-label="Eterna Diamonds logo">
+  <rect width="240" height="64" fill="none"/>
+  <g transform="translate(8,8)">
+    <g fill="none" stroke="#C8A96A" stroke-width="2">
+      <polygon points="32,0 64,0 80,16 48,48 16,16" />
+      <path d="M32,0 L48,16 L64,0" />
+      <path d="M16,16 L48,16 L80,16" />
+      <path d="M48,16 L48,48" />
+      <path d="M32,0 L16,16" />
+      <path d="M64,0 L80,16" />
+    </g>
+    <g transform="translate(90,8)" fill="#C8A96A">
+      <text x="0" y="24" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="2">ETERNA</text>
+      <text x="0" y="44" font-family="Montserrat, Arial, sans-serif" font-size="14" letter-spacing="4">DIAMONDS</text>
+    </g>
+  </g>
+</svg>

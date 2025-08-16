@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Placeholder product image">
+  <rect width="800" height="600" fill="#F5F6FA"/>
+  <g transform="translate(0,0)">
+    <rect x="50" y="50" width="700" height="500" rx="16" fill="white" stroke="#C8A96A" stroke-width="3"/>
+    <g transform="translate(300,140)" fill="none" stroke="#C8A96A" stroke-width="4">
+      <polygon points="50,0 150,0 200,60 100,200 0,60" />
+      <path d="M50,0 L100,60 L150,0"/>
+      <path d="M0,60 L100,60 L200,60"/>
+      <path d="M100,60 L100,200"/>
+    </g>
+  </g>
+</svg>
